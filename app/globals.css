@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== پالت رنگی: اینجا شخصی‌سازی کنید ===== */
+:root {
+  --base: #fffaf0;
+  --surface: #ffffff;
+  --ink: #3b2314;
+  --honey: #f5b301;
+  --coffee: #6f4e37;
+  --line: #ecd9b0;
+}
+
+[data-theme="dark"] {
+  --base: #1c120b;
+  --surface: #2a1b11;
+  --ink: #fff3dc;
+  --honey: #ffc933;
+  --coffee: #c8a27a;
+  --line: #4a3322;
+}
+
+body {
+  background: var(--base);
+  color: var(--ink);
+  font-family: IRANSansXFaNum;
+}
+
+/* شش‌ضلعی لانه زنبور */
+.hex {
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  border-radius: 15px;
+}
+
+/* پس‌زمینه لانه زنبور */
+.hex-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--honey);
+  opacity: 0.14;
+  pointer-events: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34L28 66v34M28 0v0M28 34L0 50v34l28 16 28-16V50L28 34' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E") 0 0 / 56px 100px;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34L28 66v34M28 0v0M28 34L0 50v34l28 16 28-16V50L28 34' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E") 0 0 / 56px 100px;
+}
+
+/* فونت ها */
+
+@layer utilities {
+  .font-light {
+    font-family: "IRANSansXFaNum", sans-serif;
+    font-weight: 500;
+  }
+
+  .font-medium {
+    font-family: "IRANSansXFaNum", sans-serif;
+    font-weight: 700;
+  }
+
+  .font-bold {
+    font-family: "IRANSansXFaNum", sans-serif;
+    font-weight: 900;
+  }
+}
+
+/* Numbers */
+@font-face {
+  font-family: "IRANSansXFaNum";
+  src: url("/Fonts/IranSansX/FarsiNumerals/IRANSansXFaNum-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
