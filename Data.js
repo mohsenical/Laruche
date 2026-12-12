@@ -1,21 +1,26 @@
 // همه‌ی اطلاعات منو اینجاست. برای افزودن محصول، یک آبجکت جدید به products اضافه کنید.
 export const cafe = {
   name: "LARUCHE",
-  tagline: "طعم گرم لانه‌ی زنبور",
+  tagline: "گرمای چوب , عطر قهوه , شیرینی عسل",
   about:
     "لاروش کافه‌ای کوچک و دنج است که قهوه‌ی تازه‌دم، نوشیدنی‌های خنک و غذاهای خانگی را در فضایی گرم و مینیمال سرو می‌کند.",
-  phone: "۰۲۱-۱۲۳۴۵۶۷۸",
-  address: "تهران، خیابان نمونه، پلاک ۱۲",
-  hours: "همه‌روزه ۸ صبح تا ۱۱ شب",
-  instagram: "https://instagram.com/laruche",
+  phone: "0914-166-9616",
+  address: "اشنویه, پایین تر از دادگستری",
+  hours: "همه‌روزه 11 صبح تا 12 شب",
+  instagram: "https://instagram.com/laruche.patough",
   telegram: "https://t.me/laruche",
   dev: "https://mohsenical.vercel.app"
 };
 
 export const categories = [
-  { id: "hot", title: "خوراکی‌های گرم", icon: "coffee" },
-  { id: "cold", title: "خوراکی‌های سرد", icon: "cold" },
-  { id: "food", title: "غذا", icon: "food" },
+  { id: "hot", title: "بار گرم", icon: "coffee" },
+  { id: "cold", title: "بار سرد", icon: "cold" },
+  { id: "food", title: "فست فود", icon: "food" },
+  { id: "cake", title: "کیک و دسر", icon: "cake" },
+  { id: "icecream", title: "بستنی و آب میوه", icon: "mocktail" },
+  { id: "mocktail", title: "ماکتل", icon: "mocktail" },
+  { id: "shake", title: "شیک ها", icon: "shake" },
+  { id: "smoothie", title: "شیک ها", icon: "smoothie" },
 ];
 
 export const products = [
