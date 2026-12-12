@@ -20,7 +20,7 @@ export const categories = [
   { id: "icecream", title: "بستنی و آب میوه", icon: "mocktail" },
   { id: "mocktail", title: "ماکتل", icon: "mocktail" },
   { id: "shake", title: "شیک ها", icon: "shake" },
-  { id: "smoothie", title: "شیک ها", icon: "smoothie" },
+  { id: "smoothie", title: "اسموتی ها", icon: "smoothie" },
 ];
 
 export const products = [
